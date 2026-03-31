@@ -15,6 +15,7 @@ Rule:
 
 What belongs here:
 - phase definitions and objectives
+- links to optional per-phase detail files under `docs/product/scope/`
 - epic outcomes and status
 - PRD requirement references
 - linked ExecPlans per epic
@@ -31,6 +32,7 @@ What does not belong here:
 Status: `PLANNED | ACTIVE | DONE | BLOCKED`
 Objective:
 Success signal:
+Detail file: `docs/product/scope/PHASE-01.md` (optional)
 Epics:
 - `EPIC-0001`
 

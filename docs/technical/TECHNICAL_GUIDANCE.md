@@ -1,6 +1,14 @@
-﻿# TECHNICAL_GUIDANCE
+# TECHNICAL_GUIDANCE
+
+Meta:
+- Kind: technical
+- Status: SCAFFOLD
+- Source of truth for: engineering principles, implementation quality bar, and links to concrete technical operating docs
+- Read when: defining or applying technical policy
+- Related: `docs/technical/ARCHITECTURE.md`, `docs/technical/CI_CD.md`, `docs/technical/TESTING.md`
 
 ## Definition
+
 Purpose: technical operating policy for implementation quality and delivery reliability.
 
 What belongs here:
@@ -35,21 +43,27 @@ What does not belong here:
 - Cover happy paths, edge cases, and failure modes.
 - Add regression tests for every fixed bug.
 - Capture reproducible verification steps.
+- Follow `docs/technical/TESTING.md` for test-scope selection during implementation and final verification.
 
 ## 4) CI Policy (Pull Request Gates)
 
 Minimum required checks:
 - build succeeds
-- lint passes
+- lint or format checks pass when configured
 - tests pass
-- security/dependency scan passes (if configured)
+- security or dependency scan passes when configured
+- documentation consistency checks pass when relevant
+
+Project-specific workflow mechanics, branch protection, and exact gate definitions belong in `docs/technical/CI_CD.md`.
 
 ## 5) CD and Release Policy
 
 - Deploy only from green CI.
 - Use staged rollout where feasible.
-- Keep rollback instructions current.
-- Verify post-deploy health checks and key user journeys.
+- Keep rollback or revert instructions current.
+- Verify post-release health checks and key user journeys.
+
+Concrete release workflow, approval gates, and automation design belong in `docs/technical/CI_CD.md`.
 
 ## 6) Reliability and Observability
 
